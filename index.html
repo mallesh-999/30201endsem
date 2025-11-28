@@ -1,12 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Feedback Form</title>
-
-    <style>
-        body {
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Feedback Form</title>
+<style>
+body {
             font-family: Arial, sans-serif;
             background-color: #f4f4f9;
             padding: 20px;
@@ -51,23 +50,17 @@
         }
         button:hover {
             background: #0056b3;
-        }
+     }
     </style>
 </head>
-
 <body>
-
     <div class="container">
         <h2>Student Feedback Form</h2>
-
         <form>
-
             <label>Student Name:</label>
             <input type="text" placeholder="Enter your name" required>
-
             <label>Registration Number:</label>
             <input type="text" placeholder="Enter your roll number" required>
-
             <label>Course:</label>
             <select required>
                 <option value="">Select Course</option>
@@ -76,7 +69,6 @@
                 <option>MBA</option>
                 <option>B.Sc</option>
             </select>
-
             <label>Rate the Faculty:</label>
             <select required>
                 <option value="">-- Select Rating --</option>
@@ -86,7 +78,6 @@
                 <option>Average</option>
                 <option>Poor</option>
             </select>
-
             <label>Teaching Effectiveness:</label>
             <select required>
                 <option value="">-- Select Option --</option>
@@ -95,14 +86,10 @@
                 <option>Neutral</option>
                 <option>Ineffective</option>
             </select>
-
             <label>Comments / Suggestions:</label>
             <textarea placeholder="Write your feedback here..."></textarea>
-
             <button type="submit">Submit Feedback</button>
-
         </form>
     </div>
-
 </body>
 </html>
